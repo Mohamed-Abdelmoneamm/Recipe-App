@@ -1,75 +1,25 @@
-# Nuxt Minimal Starter
+# Recipe App
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+![Nuxt 4](https://img.shields.io/badge/Nuxt_4-184F44?style=flat&logo=nuxt&logoColor=00DC82)
+![Vue 3](https://img.shields.io/badge/Vue_3-184F44?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![TypeScript](https://img.shields.io/badge/TypeScript-263447?style=flat&logo=typescript&logoColor=69AEFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-263447?style=flat&logo=tailwindcss&logoColor=38BDF8)
 
-## Setup
+When I’m deciding what to cook, I usually want two answers first. How long will it take, and do I have the ingredients?
 
-Make sure to install dependencies:
+The recipe cards show cooking time and ratings. Open a recipe for the ingredient list and instructions. The data comes from [DummyJSON](https://dummyjson.com/recipes).
 
-```bash
-# npm
+## How it works
+
+- [The home page](pages/index.vue) loads the recipe collection.
+- [The recipe page](pages/recipes/%5Bid%5D.vue) uses the ID in the URL to fetch one dish.
+- [Recipe types](types/type.ts) describe the data used by the views.
+
+## Run locally
+
+```sh
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Use `npm run build` for a production build. Preview the build with `npm run preview`.
